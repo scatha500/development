@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>About Us</title>
+</head>
+<body>
+	<nav class="navbar">
+  <h2>IWB PTY LTD</h2>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+<h1><u>About Us</u></h1>
+<p>
+One of our main objectives is to contribute to a clean and healthy environment using an integrated approach to waste management and our vision is to become the preferred waste management company for the region and to develop a global brand that will partner with our stakeholders and communities to manage & reduce waste from collection to disposal while recovering valuable resources and creating clean, renewable energy.
+</p>
+<div class="container">
+  <img src="bin.webp">
+  <img src="phone.webp">
+  <img src="recycle.webp">
+</div>
+
+
+
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('active');
+}
+</script>
+<footer class="footer">
+  <div>© 2023 IWB PTY LTD. All rights reserved</div>     
+   
+</footer>
+
+
+
+</body>
+</html>
